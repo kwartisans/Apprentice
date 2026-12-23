@@ -9,7 +9,7 @@ A complete, working React Native app using everything from the 8 weeks.
 Your app must have ALL of the following:
 
 **Data:**
-- At least one live API integration (Mbaza API or another real API)
+- At least one live API integration (Fake Store API or another real public API)
 - FlatList with pull-to-refresh
 - Loading, error and empty states
 

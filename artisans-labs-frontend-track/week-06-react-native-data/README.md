@@ -8,15 +8,15 @@
 - Loading and error states in RN
 - useEffect in React Native context
 
-## Assignment: Mbaza Topics in React Native
+## Assignment: Product Store in React Native
 Extend your Week 5 app:
 
-1. Replace hardcoded topics with live data from `https://mbaza-topics.vercel.app/`
+1. Replace hardcoded products with live data from `https://fakestoreapi.com/products`
 2. Display them in a FlatList with pull-to-refresh
 3. Show a loading spinner (ActivityIndicator) while fetching
 4. Show an error message with a "Retry" button if fetch fails
-5. Show "No topics" if the list is empty
-6. Tapping a topic navigates to a detail screen
+5. Show "No products" if the list is empty
+6. Tapping a product navigates to a detail screen showing the image, price, rating and description
 
 **Requirements:**
 - FlatList with `keyExtractor` and `renderItem`
@@ -24,7 +24,7 @@ Extend your Week 5 app:
 - All 3 states handled: loading / error / empty
 - Detail screen shows all fields from the API response
 
-**Stretch goal:** Add a search bar above the FlatList that filters in real time
+**Stretch goal:** Add a search bar above the FlatList that filters by product name in real time
 
 ## How to submit
 1. Branch: `week-06/your-name`

@@ -8,23 +8,23 @@
 - Loading, error and empty states
 - React Router (basic navigation)
 
-## Assignment: Mbaza Topics Explorer
+## Assignment: Product Explorer
 Build a React app that:
 
-1. Fetches topics from `https://mbaza-topics.vercel.app/`
-2. Displays them as cards (name + questionsCount)
+1. Fetches products from `https://fakestoreapi.com/products`
+2. Displays them as cards (title, price, category, rating)
 3. Shows a loading spinner while fetching
 4. Shows an error message if fetch fails
-5. Shows "No topics found" if the list is empty
-6. Clicking a card navigates to a detail page `/topics/:id` showing all fields
+5. Shows "No products found" if the list is empty
+6. Clicking a card navigates to a detail page `/products/:id` showing all fields including the product image
 
 **Requirements:**
 - Use useEffect for the fetch
 - Handle all 3 states: loading / error / data
 - Use React Router v6 for navigation
-- Match the layout as closely as possible to Mbaza's design language
+- Display the product image on both the card and the detail page
 
-**Stretch goal:** Add a search bar that filters topics by name in real time
+**Stretch goal:** Add a search bar that filters products by name in real time
 
 ## How to submit
 1. Branch: `week-03/your-name`

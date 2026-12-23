@@ -11,10 +11,10 @@
 ## Assignment: Data Transformer
 Build a JavaScript script (Node.js or browser console) that:
 
-1. Fetches data from `https://mbaza-topics.vercel.app/`
-2. Filters topics where `questionsCount` is greater than 0
-3. Sorts them by `questionsCount` descending
-4. Returns a formatted array with only: `{ id, name, questionsCount }`
+1. Fetches products from `https://fakestoreapi.com/products`
+2. Filters products where `rating.rate` is greater than 4.0
+3. Sorts them by `price` ascending
+4. Returns a formatted array with only: `{ id, title, price, category }`
 5. Logs the result to the console
 
 **Requirements:**
@@ -23,7 +23,7 @@ Build a JavaScript script (Node.js or browser console) that:
 - Handle the error case (what if fetch fails?)
 - No libraries — vanilla JavaScript only
 
-**Stretch goal:** Add a function that groups topics by their first letter alphabetically.
+**Stretch goal:** Add a function that groups products by their `category`.
 
 ## How to submit
 1. Fork this repo

@@ -13,12 +13,12 @@ Take your Week 3 project and:
 
 1. Convert all `.jsx` files to `.tsx`
 2. Add TypeScript interfaces for all props and API response shapes
-3. Move fetch logic into a custom hook: `useTopics()`
+3. Move fetch logic into a custom hook: `useProducts()`
 4. Add a theme context (light/dark) with a toggle button
 
 **Requirements:**
 - Zero TypeScript errors (`tsc --noEmit` must pass)
-- `useTopics` hook must return: `{ data, loading, error, refetch }`
+- `useProducts` hook must return: `{ data, loading, error, refetch }`
 - Theme toggle must persist to localStorage
 - No `any` types allowed
 

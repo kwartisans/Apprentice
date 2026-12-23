@@ -14,11 +14,11 @@ Using Expo, build a React Native app with 2 screens:
 **Screen 1 — Home:**
 - App logo/name at the top
 - A welcome message
-- A "Browse Topics" button that navigates to Screen 2
+- A "Browse Products" button that navigates to Screen 2
 
-**Screen 2 — Topics List:**
-- A simple list of 5 hardcoded topics (no API yet)
-- Each item shows: topic name + a placeholder icon
+**Screen 2 — Products List:**
+- A simple list of 5 hardcoded products (no API yet)
+- Each item shows: product name + a placeholder icon
 - A back button
 
 **Requirements:**
@@ -27,7 +27,7 @@ Using Expo, build a React Native app with 2 screens:
 - StyleSheet only — no Tailwind or NativeWind yet
 - Must run on Android (test with Expo Go)
 
-**Stretch goal:** Match the layout to Mbaza's mobile app screens
+**Stretch goal:** Add a category badge to each product item
 
 ## How to submit
 1. Branch: `week-05/your-name`
