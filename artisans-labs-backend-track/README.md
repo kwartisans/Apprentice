@@ -14,7 +14,7 @@
 
 ---
 
-> Curriculum adapted from [AmaliTech Training Academy — BackEnd-Labs](https://github.com/AmaliTech-Training-Academy/BackEnd-Labs). Used with permission.
+> Curriculum adapted from [AmaliTech Training Academy — BackEnd-Labs](https://github.com/AmaliTech-Training-Academy/BackEnd-Labs).
 
 ---
 

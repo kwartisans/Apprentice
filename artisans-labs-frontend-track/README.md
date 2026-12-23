@@ -15,7 +15,7 @@
 
 ---
 
-> Curriculum adapted from [AmaliTech Training Academy — FrontEnd-Labs](https://github.com/AmaliTech-Training-Academy/FrontEnd-Labs). Used with permission.
+> Curriculum adapted from [AmaliTech Training Academy — FrontEnd-Labs](https://github.com/AmaliTech-Training-Academy/FrontEnd-Labs).
 
 ---
 

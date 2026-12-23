@@ -35,8 +35,8 @@ Two tracks run in parallel — frontend and backend — each with weekly lab sub
 
 ## Credits
 
-Curriculum structure and lab projects adapted from the
-[AmaliTech Training Academy](https://github.com/AmaliTech-Training-Academy) open curriculum
+Curriculum structure and lab projects adapted from
+[AmaliTech Training Academy](https://github.com/AmaliTech-Training-Academy)
 ([FrontEnd-Labs](https://github.com/AmaliTech-Training-Academy/FrontEnd-Labs) ·
 [BackEnd-Labs](https://github.com/AmaliTech-Training-Academy/BackEnd-Labs)).
-Used with permission. All credit for the original curriculum design goes to the AmaliTech team.
+All credit for the original curriculum design goes to the AmaliTech team.
