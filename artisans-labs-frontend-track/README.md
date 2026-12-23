@@ -13,6 +13,12 @@
 | 7 | React Native | Screen Clone + FlatList & Data | 🔒 Locked |
 | 8 | Capstone | Profile Features + Full App | 🔒 Locked |
 
+---
+
+> Curriculum adapted from [AmaliTech Training Academy — FrontEnd-Labs](https://github.com/AmaliTech-Training-Academy/FrontEnd-Labs). Used with permission.
+
+---
+
 **Rules:**
 - Submit both labs each week as separate Pull Requests before Friday 5:00 PM Kigali time
 - Each PR must include a screenshot or screen recording of the working result

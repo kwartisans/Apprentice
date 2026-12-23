@@ -12,6 +12,12 @@
 | 7 | Spring Security | Authentication & authorization | 🔒 Locked |
 | 8 | Advanced Optimization & Deployment | Blogging Platform / Hospital / E-Commerce V | 🔒 Locked |
 
+---
+
+> Curriculum adapted from [AmaliTech Training Academy — BackEnd-Labs](https://github.com/AmaliTech-Training-Academy/BackEnd-Labs). Used with permission.
+
+---
+
 **Rules:**
 - Submit each week's lab as a Pull Request before Friday 5:00 PM Kigali time
 - Your PR must include passing test output and a brief write-up of what you built
